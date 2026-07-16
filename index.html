@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bolly Shampoo Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for modern typography matching the design -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,800;0,900;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="landing-container">
+        <!-- Navigation Bar -->
+        <nav class="navbar">
+            <div class="logo">bolly</div>
+            <div class="nav-links">
+                <a href="#" class="active">Shop <span class="plus">+</span></a>
+                <a href="#">About</a>
+                <a href="#">Blog</a>
+                <a href="#">Contact</a>
+            </div>
+            <div class="nav-right">
+                <span class="cart-text">Cart</span>
+                <div class="cart-icon-wrapper">
+                    <svg viewBox="0 0 24 24" class="bag-icon">
+                        <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"></path>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <path d="M16 10a4 4 0 01-8 0"></path>
+                    </svg>
+                    <div class="cart-badge">0</div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Hero Section -->
+        <main class="hero-section">
+            <!-- Left Side Content -->
+            <div class="hero-left">
+                <div class="tagline">
+                    <span class="root-text">FROM ROOT</span>
+                    <span class="shine-badge">TO SHINE</span>
+                </div>
+                <h1 class="main-heading">KNOCK<br>OUT<br>FLAKES</h1>
+            </div>
+
+            <!-- 3D Bottle Canvas Container -->
+            <div class="hero-center" id="canvas-container">
+                <!-- Three.js Canvas gets injected here -->
+                <div id="loading-text" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); font-weight: 600; color: #7a5cf5;">Loading 3D Model...</div>
+            </div>
+
+            <!-- Right Side Content -->
+            <div class="hero-right">
+                <p class="description">Journey in to the<br><strong>wonderful</strong> world of<br>shampoo</p>
+                <a href="#" class="explore-btn">
+                    EXPLORE MORE
+                    <span class="btn-icon">
+                        <svg viewBox="0 0 24 24">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </span>
+                </a>
+            </div>
+        </main>
+    </div>
+
+    <!-- Three.js Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    
+    <!-- Custom Application Logic -->
+    <script src="script.js"></script>
+</body>
+</html>
